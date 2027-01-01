@@ -1,542 +1,8 @@
 {
- "date": "2026-12-31",
- "fetched_at": "2026-12-31T17:26:15+01:00",
+ "date": "2027-01-01",
+ "fetched_at": "2027-01-01T17:43:06+01:00",
  "source": "https://www.menicka.cz/brno.html",
  "restaurants": [
-  {
-   "name": "Restaurace Sup",
-   "url": "https://www.menicka.cz/6347-restaurace-sup.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Silvestrovská nabídka",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "ILEGAL",
-   "url": "https://www.menicka.cz/9404-ilegal.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace U Trávníčka",
-   "url": "https://www.menicka.cz/3139-restaurace-u-travnicka.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Madama Cristina",
-   "url": "https://www.menicka.cz/9557-madama-cristina.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Malá polévka nebo malý salát + Hlavní chod + Espresso nebo limo, nebo Prosecco (330)",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Polévka – hřibové velouté, krutony (125)",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Vitello Tonnato - hovězí váleček Fassone Piemontese, tonné omáčka, kapary, žloutek, olivový olej, pečivo Carlini (290)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Stracciatella -trhaná buvolí mozzarella, mascarpone a křen, marinovaná čekanka v grepu, pesto z mandlí a kaparů, pečivo Carlini (290)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Spaghetti ragù - bio těstoviny Molino Agostini, masové ragù, bylinky, sýr Gran Monviso (290)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Ghinefle - zapečené knedlíky z kapusty a sýru Toma, fonduta ze sýru Raschera (290)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Salsiccia - hovězí salsiccia Fassone Piemontese, kukuřičná polenta se sýrem Toma, rajčatové demi-glace (290)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Salát, vejce & citrusy - mix salátů, sezónní zelenina, ztracené vejce, sicilské citrusy, pečivo (260)",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Restaurace & Bar Baroko",
-   "url": "https://www.menicka.cz/3205-restaurace-bar-baroko.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Frankfurtská",
-     "price": null,
-     "allergens": [
-      "1",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Vepřová pečínka, dušené zelí, domácí knedlík",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "9",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Po celý týden nabízíme:",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Pomalu tažený hovězí krk na koř. zelenině a červeném víně, šť. brambory",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Ratatouille s grilovaným tofu, toast",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "6",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažené vepřové řízečky s česnekem, bramborový salát",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9",
-      "10",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Salát Caesar s filovaným kuřecím masem a krutony",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "4",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažený hermelín, vařené brambory, domácí tatarka",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "U Karla",
-   "url": "https://www.menicka.cz/6695-u-karla.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Hospoda U Kostela",
-   "url": "https://www.menicka.cz/5822-hospoda-u-kostela.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurant La Corrida - Žabovřesky",
-   "url": "https://www.menicka.cz/4898-restaurant-la-corrida-zabovresky.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hovězí vývar s masem a nudlemi",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Zeleninový salát, grilovaný hermelín, brusinky, tost s česnekem",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Smažený kuřecí řízek, vařené brambory, zeleninová ozdoba",
-     "price": "219 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Olymp Pub",
-   "url": "https://www.menicka.cz/9987-olymp-pub.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Cosmopolis Grill",
-   "url": "https://www.menicka.cz/9305-cosmopolis-grill.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Fasoláda (řecká fazolová polévka)",
-     "price": "45 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Patatósupa (řecká bramborová polévka)",
-     "price": "45 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Gigantes fůrnu (pečené řecké fazole Gigantes s rajčaty a sýrem Feta, pita chléb)",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Dakos Kritis (řecký salát s krétským chlebem, rajčata, olivy a Feta sýr)",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Brizola chiriní (vepřová kotleta na grilu s pečeným bramborem, tzatziki)",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Gyros chirinós (gyros vepřový s domácími hranolky, tzatziki a pitou)",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Gyros kotópulo (gyros kuřecí s domácími hranolky, tzatziki a pitou)",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Restobar Onyx",
-   "url": "https://www.menicka.cz/6722-restobar-onyx.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka – Čočková",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "A. 1ks Quatro formaggio (pomodoro, niva, hermelín, uzený sýr, mozzarella, oregano)",
-     "price": "184 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "B. 150g Smažený kuřecí řízek plněný anglickou slaninou a uzeným sýrem, vařené brambory, domácí tatarská omáčka, zeleninová obloha",
-     "price": "155 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "C. 150g Pečený moravský vrabec, restované bílé zelí, domácí bramborový a houskový knedlík, vídeňská cibulka",
-     "price": "155 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "D. 350g Smažené olomoucké tvarůžky podávané na zeleninovém salátu Mix (salátová okurka, rajčata, paprika, ledový salát, cibulka), hořčično–smetanový dresink s majonézou, domácí pizza chleba s rukolovým pestem",
-     "price": "155 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Prime Steak",
-   "url": "https://www.menicka.cz/9376-prime-steak.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Na polední menu vás opět rádi přivítáme od 4. ledna 2027.",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Kavárna Spolek",
-   "url": "https://www.menicka.cz/10331-kavarna-spolek.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "večer polévka dle týdenní nabídky",
-     "price": "25 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Celodenní nabídka: smažený sýr, hranolky, tatarka",
-     "price": "145 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Celodenní nabídka: smažený řízek, hranolky, tatarka",
-     "price": "145 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Celodenní nabídka: smažený květák, hranolky, tatarka",
-     "price": "145 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Nohavice špenátového štrúdlu",
-     "price": "130 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Domácí pomazánka s pečivem",
-     "price": "85 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Nakládaný hermelín s pečivem",
-     "price": "95 Kč",
-     "allergens": [
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    }
-   ]
-  },
-  {
-   "name": "Restaurace Slatinský šenk",
-   "url": "https://www.menicka.cz/3238-restaurace-slatinsky-senk.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Čočková s párkem A1;9",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Vepřová směs se zeleninou, jasmínová rýže A1",
-     "price": "149 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Kuřecí stripsy, vařené brambory, tatarská omáčka A1;",
-     "price": "159 Kč",
-     "allergens": [
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Tortilla s grilovaným kuřecím masem, pikantní dresing A1;",
-     "price": "165 Kč",
-     "allergens": [
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Pizza Salámová A1;7",
-     "price": "165 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Burger s vepřovým BBQ trhaným masem, hranolky A1",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Zeleninový salát s grilovaným hermelínem, jogurtový dresing, toast A1;7",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Hostinec U Pantátů",
-   "url": "https://www.menicka.cz/3883-hostinec-u-pantatu.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Bar \"U NÁS\"",
-   "url": "https://www.menicka.cz/10347-bar-u-nas.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Na Purkyňce",
-   "url": "https://www.menicka.cz/2647-na-purkynce.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Od 23. 12. 2026 – 3. 1. 2027 bude restaurace ZAVŘENA.",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Těšíme se na Vás zase 4. 1.",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Přejeme pohodové svátky ?",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Tým Na Purkyňce.",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Padagali",
-   "url": "https://www.menicka.cz/4116-padagali.html",
-   "address": null,
-   "dishes": []
-  },
   {
    "name": "Bistro Fifteen",
    "url": "https://www.menicka.cz/9778-bistro-fifteen.html",
@@ -636,34 +102,34 @@
    ]
   },
   {
-   "name": "Na Solnici",
-   "url": "https://www.menicka.cz/7781-na-solnici.html",
+   "name": "U Karla",
+   "url": "https://www.menicka.cz/6695-u-karla.html",
    "address": null,
    "dishes": [
     {
-     "name": "Svěží zimní zeleninová polévka",
-     "price": "35 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Pečené žebra RIBS s nakládanou zeleninou, hořčicí, křenem, rozpečený chlebový hřebínek s bylinkovým máslem",
-     "price": "172 Kč",
+     "name": "Vyprošťovací česnečka",
+     "price": "59 Kč",
      "allergens": null,
      "soup": false,
      "status": "unknown"
     },
     {
-     "name": "Špikovaná hovězí svíčková na smetaně s houskovým knedlíkem, brusinkami a šlehačkou",
-     "price": "185 Kč",
+     "name": "Novoroční čočka s vejcem, okurkou a pečivem",
+     "price": "169 Kč",
      "allergens": null,
      "soup": false,
      "status": "unknown"
     },
     {
-     "name": "Dobrou chuť Na Solnici",
-     "price": null,
+     "name": "Novoroční čočka s klobásou, okurkou a pečivem",
+     "price": "189 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Novoroční čočka s klobásou a vejcem, okurkou a pečivem",
+     "price": "179 Kč",
      "allergens": null,
      "soup": false,
      "status": "unknown"
@@ -674,134 +140,7 @@
    "name": "U Kotelny",
    "url": "https://www.menicka.cz/3934-u-kotelny.html",
    "address": null,
-   "dishes": [
-    {
-     "name": "Vývar se zeleninou a nudlemi",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "X",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "X",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Vepřový flamendr, hranolky",
-     "price": "170 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Smažený sýr nebo hermelín, hranolky, tatarka",
-     "price": "170 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Kuřecí nebo vepřový řízek, brambory nebo bramborový salát",
-     "price": "170 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Svíčková na smetaně, houskový knedlík",
-     "price": "180 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Plzeňský guláš, opékaná klobáska, cibulka, bramboráčky",
-     "price": "180 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Medailonky z vepřové panenky, sázené vejce, hranolky, tatarka",
-     "price": "180 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "U Třech čertů - Starobrněnská",
-   "url": "https://www.menicka.cz/8402-u-trech-certu-starobrnenska.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka: Gulášová",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažený kuřecí řízek, vařené máslové brambory, sterilovaná okurka",
-     "price": "175 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "T 1) Lívance s javorovým sirupem, zakysanou smetanou a malinami",
-     "price": "155 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "T 2) Grilovaný hermelín ve slanině na lůžku listových salátů, rozpečená máslová bageta",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "T 3) Pečená vepřová žebra na medu, sterilovaná zelenina, hořčice, křen, chléb",
-     "price": "205 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "9",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
+   "dishes": []
   },
   {
    "name": "Na Chajdě",
@@ -810,51 +149,208 @@
    "dishes": []
   },
   {
+   "name": "Restaurace Sup",
+   "url": "https://www.menicka.cz/6347-restaurace-sup.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace U Trávníčka",
+   "url": "https://www.menicka.cz/3139-restaurace-u-travnicka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Kavárna Spolek",
+   "url": "https://www.menicka.cz/10331-kavarna-spolek.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "večer polévka dle týdenní nabídky",
+     "price": "25 Kč",
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Celodenní nabídka: smažený sýr, hranolky, tatarka",
+     "price": "145 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Celodenní nabídka: smažený řízek, hranolky, tatarka",
+     "price": "145 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Celodenní nabídka: smažený květák, hranolky, tatarka",
+     "price": "145 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Nohavice špenátového štrúdlu",
+     "price": "130 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Domácí pomazánka s pečivem",
+     "price": "85 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Nakládaný hermelín s pečivem",
+     "price": "95 Kč",
+     "allergens": [
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    }
+   ]
+  },
+  {
+   "name": "Padagali",
+   "url": "https://www.menicka.cz/4116-padagali.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Bar \"U NÁS\"",
+   "url": "https://www.menicka.cz/10347-bar-u-nas.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace & Bar Baroko",
+   "url": "https://www.menicka.cz/3205-restaurace-bar-baroko.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Nemilosrdných Bratří",
+   "url": "https://www.menicka.cz/3185-u-nemilosrdnych-bratri.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurant La Corrida - Žabovřesky",
+   "url": "https://www.menicka.cz/4898-restaurant-la-corrida-zabovresky.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Slatinský šenk",
+   "url": "https://www.menicka.cz/3238-restaurace-slatinsky-senk.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Státní svátek NOVÝ ROK",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Na Purkyňce",
+   "url": "https://www.menicka.cz/2647-na-purkynce.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Od 23. 12. 2026 – 3. 1. 2027 bude restaurace ZAVŘENA.",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Těšíme se na Vás zase 4. 1.",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Přejeme pohodové svátky ?",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Tým Na Purkyňce.",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "ILEGAL",
+   "url": "https://www.menicka.cz/9404-ilegal.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Prime Steak",
+   "url": "https://www.menicka.cz/9376-prime-steak.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Na polední menu vás opět rádi přivítáme od 4. ledna 2027.",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Hostinec U Pantátů",
+   "url": "https://www.menicka.cz/3883-hostinec-u-pantatu.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Divá Bára",
+   "url": "https://www.menicka.cz/6468-diva-bara.html",
+   "address": null,
+   "dishes": []
+  },
+  {
    "name": "Padthai",
    "url": "https://www.menicka.cz/8483-padthai.html",
    "address": null,
    "dishes": [
-    {
-     "name": "TOM TOUD NUENG – hovězí maso, nudle, zelenina, thajské bylinky",
-     "price": null,
-     "allergens": [
-      "1",
-      "6"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "KENG KARI KAI – kuřecí maso na žlutém kari s kokos. mlékem, bambus, houby, lilek, cuketa, bazalka, jasmínová rýže",
-     "price": "189 Kč",
-     "allergens": [
-      "6",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "PAD THAI NUENG – orestované rýžové nudle s hovězím masem a zeleninou, tofu, sójové kličky, arašídy, vejce, thajské bylinky",
-     "price": "189 Kč",
-     "allergens": [
-      "3",
-      "5",
-      "6"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "CHAJ TEW – Thajská omeleta, vejce, rajčata, žampiony, cibule, bazalka, jasmínová rýže, bylinky",
-     "price": "189 Kč",
-     "allergens": [
-      "3",
-      "6"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
     {
      "name": "Týdenní speciál: PAD MAMUANG – orestované kuřecí maso na ústřicové omáčce s kešu, paprika, fazolky, rajče, jasmínová rýže",
      "price": "249 Kč",
@@ -941,488 +437,14 @@
    ]
   },
   {
-   "name": "Divá Bára",
-   "url": "https://www.menicka.cz/6468-diva-bara.html",
+   "name": "La Famiglia",
+   "url": "https://www.menicka.cz/3177-la-famiglia.html",
    "address": null,
    "dishes": []
-  },
-  {
-   "name": "Jídelna Kocourek",
-   "url": "https://www.menicka.cz/2692-jidelna-kocourek.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Obědy na 28. -31. 12 bylo možné objednat nejpozději 20. 12. 6. Objednávka je závazná a od 21. 12. ji nelze změnit.",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Naber si",
-   "url": "https://www.menicka.cz/3882-naber-si.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Na Mlatech",
-   "url": "https://www.menicka.cz/2771-na-mlatech.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace a penzion U Honzáků",
-   "url": "https://www.menicka.cz/2756-restaurace-a-penzion-u-honzaku.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Thalie",
-   "url": "https://www.menicka.cz/6691-thalie.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Butchers",
-   "url": "https://www.menicka.cz/2718-butchers.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Bernard Bar",
-   "url": "https://www.menicka.cz/6980-bernard-bar.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Noem Arch Restaurant",
-   "url": "https://www.menicka.cz/2613-noem-arch-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Naše Vaše Bistro",
-   "url": "https://www.menicka.cz/4917-nase-vase-bistro.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "El Fausto",
-   "url": "https://www.menicka.cz/2683-el-fausto.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Na Růžku",
-   "url": "https://www.menicka.cz/3854-na-ruzku.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "SILVESTR - Zeleninový krém s opečeným rohlíkem",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Špagety s boloňským ragů sypané sýrem",
-     "price": "149 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Kuřecí steak, fazolky na slanině, šťouchané brambory",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Losos na grilu, bylinková omáčka, americké brambory",
-     "price": "169 Kč",
-     "allergens": [
-      "1",
-      "4",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "U Lucerny",
-   "url": "https://www.menicka.cz/5434-u-lucerny.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Od 25. 12. do 3. 1. bude restaurace uzavřena, abychom si i my mohli užít svátky se svými rodinami.",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "U Primů",
-   "url": "https://www.menicka.cz/8409-u-primu.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hovězí vývar se zeleninou a nudlemi",
-     "price": null,
-     "allergens": [
-      "9"
-     ],
-     "soup": true,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Česneková s chlebovými krutony",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Grilovaný vepřový steak s máslovou kukuřicí, hranolky, tatarka",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažený květák, vařený brambor, tatarka",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Hovězí po burgundsku, štouchané brambory",
-     "price": "159 Kč",
-     "allergens": [
-      "1"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažené tvarůžky, vařené brambory, tatarka",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Španělský hovězí ptáček, dušená rýže",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Potrefená Husa Líšeň",
-   "url": "https://www.menicka.cz/2621-potrefena-husa-lisen.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Silvestr - otevřeno od 10 do 16 hodin",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Svatoboj",
-   "url": "https://www.menicka.cz/2764-svatoboj.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pavillon",
-   "url": "https://www.menicka.cz/2702-pavillon.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Vážení hosté, od 24. 12. 2026 do 3. 1. 2027 bude naše restaurace uzavřena. Budeme se na Vás",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Kometa Pub Miki",
-   "url": "https://www.menicka.cz/2678-kometa-pub-miki.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Štatl",
-   "url": "https://www.menicka.cz/4946-statl.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Hospůdka U Bosé nohy",
-   "url": "https://www.menicka.cz/2753-hospudka-u-bose-nohy.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hrstková",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Srnčí guláš, 1/2 bramboráčky + 1/2 houskové knedlíky",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Kuřecí steak s opečenou slaninou a sýrovou omáčkou, hranolky",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Smažený sýr, vařené brambory, tat. omáčka",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
   },
   {
    "name": "Havana Restaurant",
    "url": "https://www.menicka.cz/3833-havana-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Bistro Leháro",
-   "url": "https://www.menicka.cz/5343-bistro-leharo.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Zlatá Loď",
-   "url": "https://www.menicka.cz/2618-zlata-lod.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "KUŘECÍ VÝVAR S BROKOLICÍ se šlehaným vejcem a sekanou petrželovou natí",
-     "price": "39 Kč",
-     "allergens": [
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "no_gluten"
-    },
-    {
-     "name": "150g VEPŘOVÝ GULÁŠ s cibulovým salátkem a kynutým houskovým knedlíkem",
-     "price": "165 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "170g RAKOUSKÝ GERMKNÖDEL plněný povidlím a vanilkovou omáčkou",
-     "price": "189 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "250g RIZOTO S ŽAMPIONY A SMETANOU s kuřecím masem, kyselou okurkou, sypané sýrem",
-     "price": "189 Kč",
-     "allergens": [
-      "7",
-      "12"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "350g KUŘECÍ PALIČKY MARINOVANÉ V BBQ OMÁČCE se salátkem Coleslaw a rozpečenou bagetkou",
-     "price": "189 Kč",
-     "allergens": [
-      "3",
-      "7",
-      "9",
-      "10"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "150g VEPŘOVÁ KOTLETA SE SÁZENÝM VEJCEM slaninou, bramborovými hranolkami a sweet chilli omáčkou",
-     "price": "199 Kč",
-     "allergens": [
-      "3"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "300g SALÁT S GRILOVANÝM HERMELÍNEM z čerstvé zeleniny, cherry rajčátky, hermelínem a bagetkou",
-     "price": "199 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "200g „ŘECKÝ HOVĚZÍ GYROS S TZATZIKI & ZELENINOU“ Šťavnaté kořeněné proužky hovězího masa v řeckém stylu, doplněné zlatavými hranolky, čerstvou zeleninou a chladivým jogurtovým tzatziki",
-     "price": "249 Kč",
-     "allergens": [
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "100g CREME BRULEE s borůvkovou redukcí a čerstvou mátou",
-     "price": "89 Kč",
-     "allergens": [
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "100g OKURKOVO RAJČATOVÝ SALÁT se zakysanou smetanou a česnekem",
-     "price": "69 Kč",
-     "allergens": [
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "0, 33 l Coca-Cola Zero Zero",
-     "price": "49 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "0, 33 l Coca-Cola, Coca-Cola Zero",
-     "price": "49 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "0, 5 l Zlatopramen Grep non-alc.",
-     "price": "49 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Tripoli Starobrňenská",
-   "url": "https://www.menicka.cz/3207-tripoli-starobrnenska.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka: 0, 22l Polévka s vaječným kapáním",
-     "price": "35 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Menu 1: 250g Gnocchi Pomodoro",
-     "price": "169 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Menu 2: 250g Chilli con Carne v tortille",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Menu 3: Pizza Bianca (smetana, mozzarella, šunka, pórek) 189",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Jídelna 100 chutí",
-   "url": "https://www.menicka.cz/2685-jidelna-100-chuti.html",
    "address": null,
    "dishes": []
   },
@@ -1476,101 +498,30 @@
    ]
   },
   {
-   "name": "Monte Bú",
-   "url": "https://www.menicka.cz/2652-monte-bu.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Dovolujeme si vás upozornit, že Monte Bú od 23. 8. 2026 prochází kompletní rekonstrukcí.",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Nová Chaloupka",
-   "url": "https://www.menicka.cz/2779-nova-chaloupka.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Vittorio Restaurant",
-   "url": "https://www.menicka.cz/6666-vittorio-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Dvou Hřebíčků",
-   "url": "https://www.menicka.cz/5349-u-dvou-hrebicku.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Hotel Rakovec",
-   "url": "https://www.menicka.cz/2694-hotel-rakovec.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Pórková s vejcem",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Segedínský guláš, houskový knedlík 159",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Cordon bleu, vařené brambory, rajčatový salát 179",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Kuřecí supreme, houbová omáčka, šťouchané brambory 199",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "By the way",
-   "url": "https://www.menicka.cz/5820-by-the-way.html",
-   "address": null,
-   "dishes": []
-  },
-  {
    "name": "Pivovarská restaurace U Richarda",
    "url": "https://www.menicka.cz/3867-pivovarska-restaurace-u-richarda.html",
    "address": null,
    "dishes": [
     {
-     "name": "Uzená s bramborem, kroupami a zeleninou",
+     "name": "Čočková s uzeninou",
      "price": null,
      "allergens": [
       "1",
       "7",
-      "9"
+      "9",
+      "12"
      ],
      "soup": true,
      "status": "gluten"
     },
     {
-     "name": "Pečený bůček po selsku, červené zelí, domácí bramborový knedlík",
+     "name": "Hovězí guláš s červenou cibulí, dvoukváskový chléb",
      "price": "195 Kč",
      "allergens": [
       "1",
       "3",
-      "7"
+      "7",
+      "12"
      ],
      "soup": false,
      "status": "gluten"
@@ -1578,14 +529,28 @@
    ]
   },
   {
-   "name": "Restaurace U Tomana",
-   "url": "https://www.menicka.cz/6897-restaurace-u-tomana.html",
+   "name": "Pavillon",
+   "url": "https://www.menicka.cz/2702-pavillon.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Vážení hosté, od 24. 12. 2026 do 3. 1. 2027 bude naše restaurace uzavřena. Budeme se na Vás",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Štatl",
+   "url": "https://www.menicka.cz/4946-statl.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "La Famiglia",
-   "url": "https://www.menicka.cz/3177-la-famiglia.html",
+   "name": "By the way",
+   "url": "https://www.menicka.cz/5820-by-the-way.html",
    "address": null,
    "dishes": []
   },
@@ -1632,23 +597,38 @@
    ]
   },
   {
+   "name": "Bistro U Máchala",
+   "url": "https://www.menicka.cz/6559-bistro-u-machala.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Děkujeme a Všem přejeme krásné Vánoce a šťastný nový rok",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Naber si",
+   "url": "https://www.menicka.cz/3882-naber-si.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace a penzion U Honzáků",
+   "url": "https://www.menicka.cz/2756-restaurace-a-penzion-u-honzaku.html",
+   "address": null,
+   "dishes": []
+  },
+  {
    "name": "Light of India",
    "url": "https://www.menicka.cz/5448-light-of-india.html",
    "address": null,
    "dishes": [
     {
-     "name": "Chicken soup (kuřecí polévka)",
-     "price": "35 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Chicken Tikka Tandoori (kuřecí kousky marinované ve směsi koření)",
+     "name": "Kangaroo Masala (klokaní kousky v jemně pálivé omáčce)",
      "price": "179 Kč",
      "allergens": [
       "7",
@@ -1658,7 +638,7 @@
      "status": "no_gluten"
     },
     {
-     "name": "Chicken Mango (kuřecí kostky v mango omáčce)",
+     "name": "Chicken Korma (kuřecí kousky v jemné omáčce)",
      "price": "169 Kč",
      "allergens": [
       "7",
@@ -1668,14 +648,36 @@
      "status": "no_gluten"
     },
     {
-     "name": "Veg Madras (směs zeleniny ve stř. pálivé omáčce)",
+     "name": "Dal Makhani (Tradiční jídlo z černé čočky)",
      "price": "159 Kč",
-     "allergens": null,
+     "allergens": [
+      "7",
+      "8"
+     ],
      "soup": false,
-     "status": "unknown"
+     "status": "no_gluten"
     },
     {
-     "name": "Rajma (červené fazole v nepálivé omáčce)",
+     "name": "Veg Passanda (zelenina s omáčkou z červeného vína)",
+     "price": "159 Kč",
+     "allergens": [
+      "7",
+      "8"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "Dal Tadka (národní jídlo ze žluté čočky)",
+     "price": "159 Kč",
+     "allergens": [
+      "7"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "Aloo Gobi (brambory s květákem v omáčce)",
      "price": "159 Kč",
      "allergens": [
       "7",
@@ -1703,64 +705,187 @@
    ]
   },
   {
-   "name": "Bistro U Máchala",
-   "url": "https://www.menicka.cz/6559-bistro-u-machala.html",
+   "name": "Thalie",
+   "url": "https://www.menicka.cz/6691-thalie.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Bernard Bar",
+   "url": "https://www.menicka.cz/6980-bernard-bar.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Kometa Pub Miki",
+   "url": "https://www.menicka.cz/2678-kometa-pub-miki.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Jídelna 100 chutí",
+   "url": "https://www.menicka.cz/2685-jidelna-100-chuti.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Hotel Rakovec",
+   "url": "https://www.menicka.cz/2694-hotel-rakovec.html",
    "address": null,
    "dishes": [
     {
-     "name": "Děkujeme a Všem přejeme krásné Vánoce a šťastný nový rok",
+     "name": "Česnečka se sýrem, osmažený chléb",
      "price": null,
      "allergens": null,
      "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Variace řízků (kuřecí, vepřový), vařené brambory, okurkový salát 159",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "179",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Kuřecí supreme, houbová omáčka, šťouchané brambory 199",
+     "price": null,
+     "allergens": null,
+     "soup": false,
      "status": "unknown"
     }
    ]
   },
   {
-   "name": "Tusto Titanium",
-   "url": "https://www.menicka.cz/2787-tusto-titanium.html",
+   "name": "Noem Arch Restaurant",
+   "url": "https://www.menicka.cz/2613-noem-arch-restaurant.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "U 3 Opic",
-   "url": "https://www.menicka.cz/3225-u-3-opic.html",
+   "name": "Naše Vaše Bistro",
+   "url": "https://www.menicka.cz/4917-nase-vase-bistro.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Na Knoflíku",
-   "url": "https://www.menicka.cz/3899-na-knofliku.html",
+   "name": "Na Mlatech",
+   "url": "https://www.menicka.cz/2771-na-mlatech.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Sluneční dvůr",
-   "url": "https://www.menicka.cz/2690-slunecni-dvur.html",
+   "name": "Na Růžku",
+   "url": "https://www.menicka.cz/3854-na-ruzku.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "NOVÝ ROK - Zelná",
+     "price": null,
+     "allergens": [
+      "1",
+      "7",
+      "9"
+     ],
+     "soup": true,
+     "status": "gluten"
+    },
+    {
+     "name": "Čočka na kyselo, sázené vejce, ½ klobásy, okurek, pečivo",
+     "price": "149 Kč",
+     "allergens": [
+      "1"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Vepřový flamendr, hranolky",
+     "price": "159 Kč",
+     "allergens": [
+      "1",
+      "6"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Losos na grilu, bylinková omáčka, americké brambory",
+     "price": "169 Kč",
+     "allergens": [
+      "1",
+      "4",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    }
+   ]
+  },
+  {
+   "name": "U Dvou Hřebíčků",
+   "url": "https://www.menicka.cz/5349-u-dvou-hrebicku.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Pizzeria Al Capone",
-   "url": "https://www.menicka.cz/2609-pizzeria-al-capone.html",
+   "name": "Restaurace U Tomana",
+   "url": "https://www.menicka.cz/6897-restaurace-u-tomana.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Na Chatě",
-   "url": "https://www.menicka.cz/2645-na-chate.html",
+   "name": "Butchers",
+   "url": "https://www.menicka.cz/2718-butchers.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "U Nemilosrdných Bratří",
-   "url": "https://www.menicka.cz/3185-u-nemilosrdnych-bratri.html",
+   "name": "Bistro Leháro",
+   "url": "https://www.menicka.cz/5343-bistro-leharo.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Pivnice Masný Růžek",
-   "url": "https://www.menicka.cz/6956-pivnice-masny-ruzek.html",
+   "name": "Vittorio Restaurant",
+   "url": "https://www.menicka.cz/6666-vittorio-restaurant.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Betlém",
+   "url": "https://www.menicka.cz/5414-betlem.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Garden Food Concept",
+   "url": "https://www.menicka.cz/6361-garden-food-concept.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Krakonoš",
+   "url": "https://www.menicka.cz/6718-krakonos.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Hospůdka U Bosé nohy",
+   "url": "https://www.menicka.cz/2753-hospudka-u-bose-nohy.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Our Story beer & ribs",
+   "url": "https://www.menicka.cz/3153-our-story-beer-ribs.html",
    "address": null,
    "dishes": []
   },
@@ -1783,20 +908,8 @@
    "dishes": []
   },
   {
-   "name": "Piccolo bar",
-   "url": "https://www.menicka.cz/3167-piccolo-bar.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pizzerie Basilico",
-   "url": "https://www.menicka.cz/3870-pizzerie-basilico.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Mamlasů Brno",
-   "url": "https://www.menicka.cz/6998-u-mamlasu-brno.html",
+   "name": "Slunečnice pub",
+   "url": "https://www.menicka.cz/5841-slunecnice-pub.html",
    "address": null,
    "dishes": []
   },
@@ -1807,68 +920,50 @@
    "dishes": []
   },
   {
-   "name": "Scéna",
-   "url": "https://www.menicka.cz/10127-scena.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Ristorante Piazza",
-   "url": "https://www.menicka.cz/2664-ristorante-piazza.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Garden Food Concept",
-   "url": "https://www.menicka.cz/6361-garden-food-concept.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Slunečnice pub",
-   "url": "https://www.menicka.cz/5841-slunecnice-pub.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Krakonoš",
-   "url": "https://www.menicka.cz/6718-krakonos.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace U Zlaté Konve",
-   "url": "https://www.menicka.cz/10170-restaurace-u-zlate-konve.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pivnice U Čápa",
-   "url": "https://www.menicka.cz/2700-pivnice-u-capa.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Stronghold",
-   "url": "https://www.menicka.cz/2751-restaurace-stronghold.html",
-   "address": null,
-   "dishes": []
-  },
-  {
    "name": "Himalaya restaurant",
    "url": "https://www.menicka.cz/9683-himalaya-restaurant.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Restaurace Leonardo",
-   "url": "https://www.menicka.cz/9970-restaurace-leonardo.html",
+   "name": "Pivnice Masný Růžek",
+   "url": "https://www.menicka.cz/6956-pivnice-masny-ruzek.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Our Story beer & ribs",
-   "url": "https://www.menicka.cz/3153-our-story-beer-ribs.html",
+   "name": "Tusto Titanium",
+   "url": "https://www.menicka.cz/2787-tusto-titanium.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Knoflíku",
+   "url": "https://www.menicka.cz/3899-na-knofliku.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U 3 Opic",
+   "url": "https://www.menicka.cz/3225-u-3-opic.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Chatě",
+   "url": "https://www.menicka.cz/2645-na-chate.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restobar Onyx",
+   "url": "https://www.menicka.cz/6722-restobar-onyx.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Mamlasů Brno",
+   "url": "https://www.menicka.cz/6998-u-mamlasu-brno.html",
    "address": null,
    "dishes": []
   },
@@ -1879,14 +974,224 @@
    "dishes": []
   },
   {
+   "name": "Pizzerie Basilico",
+   "url": "https://www.menicka.cz/3870-pizzerie-basilico.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Svatoboj",
+   "url": "https://www.menicka.cz/2764-svatoboj.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Sluneční dvůr",
+   "url": "https://www.menicka.cz/2690-slunecni-dvur.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Ristorante Piazza",
+   "url": "https://www.menicka.cz/2664-ristorante-piazza.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Zlatá Loď",
+   "url": "https://www.menicka.cz/2618-zlata-lod.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Cosmopolis Grill",
+   "url": "https://www.menicka.cz/9305-cosmopolis-grill.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Piccolo bar",
+   "url": "https://www.menicka.cz/3167-piccolo-bar.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Tripoli Starobrňenská",
+   "url": "https://www.menicka.cz/3207-tripoli-starobrnenska.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Stronghold",
+   "url": "https://www.menicka.cz/2751-restaurace-stronghold.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Lucerny",
+   "url": "https://www.menicka.cz/5434-u-lucerny.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Scéna",
+   "url": "https://www.menicka.cz/10127-scena.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Potrefená Husa Líšeň",
+   "url": "https://www.menicka.cz/2621-potrefena-husa-lisen.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pizzeria Al Capone",
+   "url": "https://www.menicka.cz/2609-pizzeria-al-capone.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Olymp Pub",
+   "url": "https://www.menicka.cz/9987-olymp-pub.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pivnice U Čápa",
+   "url": "https://www.menicka.cz/2700-pivnice-u-capa.html",
+   "address": null,
+   "dishes": []
+  },
+  {
    "name": "Restaurace Arka",
    "url": "https://www.menicka.cz/2728-restaurace-arka.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Betlém",
-   "url": "https://www.menicka.cz/5414-betlem.html",
+   "name": "Restaurace U Zlaté Konve",
+   "url": "https://www.menicka.cz/10170-restaurace-u-zlate-konve.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Nová Chaloupka",
+   "url": "https://www.menicka.cz/2779-nova-chaloupka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Leonardo",
+   "url": "https://www.menicka.cz/9970-restaurace-leonardo.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Oáza",
+   "url": "https://www.menicka.cz/4977-restaurace-oaza.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Brno Business Park",
+   "url": "https://www.menicka.cz/6372-brno-business-park.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Jídelna Kocourek",
+   "url": "https://www.menicka.cz/2692-jidelna-kocourek.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Třech čertů - Starobrněnská",
+   "url": "https://www.menicka.cz/8402-u-trech-certu-starobrnenska.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "SIDDHARTHA",
+   "url": "https://www.menicka.cz/9581-siddhartha.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Bílého koníčka",
+   "url": "https://www.menicka.cz/5339-u-bileho-konicka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Fako Club restaurace",
+   "url": "https://www.menicka.cz/9365-fako-club-restaurace.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Zdravý život",
+   "url": "https://www.menicka.cz/3245-restaurace-zdravy-zivot.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Zannam",
+   "url": "https://www.menicka.cz/3918-zannam.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Hospoda U Kostela",
+   "url": "https://www.menicka.cz/5822-hospoda-u-kostela.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Svitavská Rychta",
+   "url": "https://www.menicka.cz/5410-svitavska-rychta.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Měděné pánve",
+   "url": "https://www.menicka.cz/8857-u-medene-panve.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Primů",
+   "url": "https://www.menicka.cz/8409-u-primu.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Na Halách",
+   "url": "https://www.menicka.cz/5416-restaurace-na-halach.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Singha",
+   "url": "https://www.menicka.cz/9399-singha.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "El Fausto",
+   "url": "https://www.menicka.cz/2683-el-fausto.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Bistro Franz",
+   "url": "https://www.menicka.cz/3163-bistro-franz.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Solnici",
+   "url": "https://www.menicka.cz/7781-na-solnici.html",
    "address": null,
    "dishes": []
   },
@@ -1903,8 +1208,8 @@
    "dishes": []
   },
   {
-   "name": "Bistro Franz",
-   "url": "https://www.menicka.cz/3163-bistro-franz.html",
+   "name": "Seven Food",
+   "url": "https://www.menicka.cz/4838-seven-food.html",
    "address": null,
    "dishes": []
   },
@@ -1915,116 +1220,14 @@
    "dishes": []
   },
   {
-   "name": "SIDDHARTHA",
-   "url": "https://www.menicka.cz/9581-siddhartha.html",
+   "name": "Pivovarský dům Poupě",
+   "url": "https://www.menicka.cz/8656-pivovarsky-dum-poupe.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Restaurace Na Halách",
-   "url": "https://www.menicka.cz/5416-restaurace-na-halach.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Rebio Velký Špalíček",
-   "url": "https://www.menicka.cz/2742-rebio-velky-spalicek.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Svitavská Rychta",
-   "url": "https://www.menicka.cz/5410-svitavska-rychta.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Na Musilce",
-   "url": "https://www.menicka.cz/5400-restaurace-na-musilce.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Na Špici",
-   "url": "https://www.menicka.cz/2642-na-spici.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Vegalite",
-   "url": "https://www.menicka.cz/2775-vegalite.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Zannam",
-   "url": "https://www.menicka.cz/3918-zannam.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Singha",
-   "url": "https://www.menicka.cz/9399-singha.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Zdravý život",
-   "url": "https://www.menicka.cz/3245-restaurace-zdravy-zivot.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Fako Club restaurace",
-   "url": "https://www.menicka.cz/9365-fako-club-restaurace.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Brno Business Park",
-   "url": "https://www.menicka.cz/6372-brno-business-park.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Oáza",
-   "url": "https://www.menicka.cz/4977-restaurace-oaza.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Delitree Bistro",
-   "url": "https://www.menicka.cz/8722-delitree-bistro.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Seven Food",
-   "url": "https://www.menicka.cz/4838-seven-food.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Hotel Gregor ***",
-   "url": "https://www.menicka.cz/3172-hotel-gregor.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Bílého koníčka",
-   "url": "https://www.menicka.cz/5339-u-bileho-konicka.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "E.onka",
-   "url": "https://www.menicka.cz/10291-e-onka.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Měděné pánve",
-   "url": "https://www.menicka.cz/8857-u-medene-panve.html",
+   "name": "Madama Cristina",
+   "url": "https://www.menicka.cz/9557-madama-cristina.html",
    "address": null,
    "dishes": []
   },
@@ -2035,8 +1238,26 @@
    "dishes": []
   },
   {
+   "name": "Hotel Gregor ***",
+   "url": "https://www.menicka.cz/3172-hotel-gregor.html",
+   "address": null,
+   "dishes": []
+  },
+  {
    "name": "The Immigrant",
    "url": "https://www.menicka.cz/7470-the-immigrant.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Vegalite",
+   "url": "https://www.menicka.cz/2775-vegalite.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Rebio Velký Špalíček",
+   "url": "https://www.menicka.cz/2742-rebio-velky-spalicek.html",
    "address": null,
    "dishes": []
   },
@@ -2047,8 +1268,32 @@
    "dishes": []
   },
   {
-   "name": "Pivovarský dům Poupě",
-   "url": "https://www.menicka.cz/8656-pivovarsky-dum-poupe.html",
+   "name": "E.onka",
+   "url": "https://www.menicka.cz/10291-e-onka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Na Musilce",
+   "url": "https://www.menicka.cz/5400-restaurace-na-musilce.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Delitree Bistro",
+   "url": "https://www.menicka.cz/8722-delitree-bistro.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Špici",
+   "url": "https://www.menicka.cz/2642-na-spici.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Monte Bú",
+   "url": "https://www.menicka.cz/2652-monte-bu.html",
    "address": null,
    "dishes": []
   },
@@ -2058,29 +1303,18 @@
    "address": null,
    "dishes": [
     {
-     "name": "Dršťková polévka z hlívy ústřičné",
+     "name": "Česnečka s vejcem a chlebovými krutony",
      "price": null,
      "allergens": [
       "1",
+      "3",
       "9"
      ],
      "soup": true,
      "status": "gluten"
     },
     {
-     "name": "1. Smažené tvarůžky, vařený brambor, tatarská omáčka",
-     "price": "179 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "2. Hovězí guláš s bramboráčky, cibule, kozí rohy a chilli",
+     "name": "1. Novoroční čočka na kyselo, opečený klobás, sázené vejce, chléb",
      "price": "189 Kč",
      "allergens": [
       "1",
@@ -2091,7 +1325,7 @@
      "status": "gluten"
     },
     {
-     "name": "4. Pizza Hawaii smetanový základ, mozzarella, šunka, ananas",
+     "name": "2. Pizza Hawaii smetanový základ, mozzarella, šunka, ananas",
      "price": "199 Kč",
      "allergens": [
       "1",
@@ -2106,117 +1340,12 @@
    ]
   },
   {
-   "name": "Club restaurant Remet",
-   "url": "https://www.menicka.cz/3174-club-restaurant-remet.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Nepal Curry House",
-   "url": "https://www.menicka.cz/9932-nepal-curry-house.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka:Bean Soup (fazolová polévka)",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Vagetable mix (brambor, kveták, hrášek, mrkev v kari omácce)",
-     "price": null,
-     "allergens": [
-      "7",
-      "8"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Chana Masala (indický cizrna s tradicní středně pálivé omácce)",
-     "price": null,
-     "allergens": [
-      "7",
-      "13"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Chicken Curry (Kurecí kostky v kari omácce)",
-     "price": null,
-     "allergens": [
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Chicken Masala (kuřecí kousky v středně pálivé omáčce Masala)",
-     "price": null,
-     "allergens": [
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Haluwa",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Green Salad",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Onion Bhaji",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Vegetable fry NUDLE",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "chutney a-Hot / b-sweet extra",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "K2",
-   "url": "https://www.menicka.cz/3912-k2.html",
-   "address": null,
-   "dishes": []
-  },
-  {
    "name": "Restaurace Na Piavě",
    "url": "https://www.menicka.cz/2770-restaurace-na-piave.html",
    "address": null,
    "dishes": [
     {
-     "name": "Silvestr – speciální nabídka",
+     "name": "Nový rok – speciální nabídka",
      "price": null,
      "allergens": null,
      "soup": true,
@@ -2225,63 +1354,8 @@
    ]
   },
   {
-   "name": "Hostinec U Semináru",
-   "url": "https://www.menicka.cz/3197-hostinec-u-seminaru.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Lišeňský pivovar",
-   "url": "https://www.menicka.cz/3873-lisensky-pivovar.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "150g Vepřové výpečky, špenát, bramborový knedlík",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "240g Kuřecí stehno na paprice, těstoviny / houskový knedlík",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "100g Smažený vepřový / kuřecí řízek, vařené brambory / hranolky",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "100g Smažený sýr, vařené brambory / hranolky, tatarka",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "400g Pečené husí stehno, cibulové zelí, lokše / knedlík",
-     "price": "249 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Líšeňský Burger, hranolky, pikant dip",
-     "price": "249 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "re.SET Caffe",
-   "url": "https://www.menicka.cz/8168-re-set-caffe.html",
+   "name": "U Dřeváka Beer&Grill",
+   "url": "https://www.menicka.cz/2752-u-drevaka-beer-grill.html",
    "address": null,
    "dishes": []
   },
@@ -2292,70 +1366,14 @@
    "dishes": []
   },
   {
-   "name": "KT Bistro & restaurant",
-   "url": "https://www.menicka.cz/9039-kt-bistro-restaurant.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Cibulačka s krutony",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "250g Francouzské brambory, míchaný salátek",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "130g Steak z vepřové kotlety, sázené vejce, pečené brambory, česnekový dip",
-     "price": "169 Kč",
-     "allergens": [
-      "3"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "150g Steak z vepřové panenky, pečená kořenová zelenina, bramborová kroketa, šípková omáčka",
-     "price": "219 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "12"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Pizza: Sugo, mozzarella, šunka, prosciutto",
-     "price": "199 Kč",
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
    "name": "La Corrida Restaurant - Bystrc",
    "url": "https://www.menicka.cz/4897-la-corrida-restaurant-bystrc.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Hostinec U Semináru",
+   "url": "https://www.menicka.cz/3197-hostinec-u-seminaru.html",
    "address": null,
    "dishes": []
   },
@@ -2374,8 +1392,8 @@
    ]
   },
   {
-   "name": "U Dřeváka Beer&Grill",
-   "url": "https://www.menicka.cz/2752-u-drevaka-beer-grill.html",
+   "name": "re.SET Caffe",
+   "url": "https://www.menicka.cz/8168-re-set-caffe.html",
    "address": null,
    "dishes": []
   },
@@ -2386,10 +1404,93 @@
    "dishes": []
   },
   {
-   "name": "re.SET Canteen",
-   "url": "https://www.menicka.cz/5336-re-set-canteen.html",
+   "name": "KT Bistro & restaurant",
+   "url": "https://www.menicka.cz/9039-kt-bistro-restaurant.html",
    "address": null,
    "dishes": []
+  },
+  {
+   "name": "K2",
+   "url": "https://www.menicka.cz/3912-k2.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Lišeňský pivovar",
+   "url": "https://www.menicka.cz/3873-lisensky-pivovar.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "0 0",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Club restaurant Remet",
+   "url": "https://www.menicka.cz/3174-club-restaurant-remet.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Státní svátek- Nový rok",
+     "price": null,
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Suzies",
+   "url": "https://www.menicka.cz/3830-suzies.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "31. 12. -3. 1. 2027 bude naše restaurace uzavřena❤️ DĚKUJEME VÁM ZA ROK 2026 ❤️Milí hosté, rok 2026 se pomalu chýlí ke konci a my bychom Vám chtěli z celého srdce poděkovat za Vaši přízeň, důvěru a každou návštěvu naší restaurace.",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
   },
   {
    "name": "Koffein",
@@ -2398,8 +1499,409 @@
    "dishes": []
   },
   {
+   "name": "re.SET Canteen",
+   "url": "https://www.menicka.cz/5336-re-set-canteen.html",
+   "address": null,
+   "dishes": []
+  },
+  {
    "name": "Restaurace Laguna",
    "url": "https://www.menicka.cz/2701-restaurace-laguna.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Grasel Haus",
+   "url": "https://www.menicka.cz/10284-grasel-haus.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Dle denní nabídky v menu",
+     "price": "19 Kč",
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Dle denní nabídky samostatně",
+     "price": "49 Kč",
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Zapečené těstoviny s kuřecím masem a špenátem",
+     "price": "129 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Grilovaný steak z kotlety, volské oko, americké brambory",
+     "price": "129 Kč",
+     "allergens": [
+      "1",
+      "3"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Vepřové výpečky, dušené bílé zelí, houskový knedlík",
+     "price": "149 Kč",
+     "allergens": [
+      "1"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Smažené kuřecí řízečky, bramborový salát s majonézou a vejci",
+     "price": "169 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Smažené sýrové Duo (camembert, gouda), hranolky, tatarka",
+     "price": "169 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    }
+   ]
+  },
+  {
+   "name": "Restaurace a pivnice Gambrinus",
+   "url": "https://www.menicka.cz/2778-restaurace-a-pivnice-gambrinus.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pizzeria & Ristorante IL CAPO",
+   "url": "https://www.menicka.cz/3149-pizzeria-ristorante-il-capo.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Hovězího pupku",
+   "url": "https://www.menicka.cz/2759-u-hoveziho-pupku.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "120g Hovězí pupek marinovaný v červeném víně, šťouchaný brambor, vídeňská cibulka A1",
+     "price": "219 Kč",
+     "allergens": [
+      "9",
+      "12"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "120g Anglický roastbeef sous vide, opékaný brambor, tatarská omáčka A3",
+     "price": "229 Kč",
+     "allergens": [
+      "10",
+      "12"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "120g Variace listových salátů s čerstvou zeleninou a kuřecím prsem, bylinkový dip, bageta",
+     "price": "185 Kč",
+     "allergens": [
+      "1",
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    }
+   ]
+  },
+  {
+   "name": "Cook point",
+   "url": "https://www.menicka.cz/4931-cook-point.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Kovárně",
+   "url": "https://www.menicka.cz/2646-na-kovarne.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Obědy Adam",
+   "url": "https://www.menicka.cz/7533-obedy-adam.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Úvozna",
+   "url": "https://www.menicka.cz/4900-uvozna.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Tusto Pizzeria Ristorante",
+   "url": "https://www.menicka.cz/2786-tusto-pizzeria-ristorante.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Fat free",
+   "url": "https://www.menicka.cz/4916-fat-free.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Svátek",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Indická restaurace Goa",
+   "url": "https://www.menicka.cz/5363-indicka-restaurace-goa.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Dal soup (čočková polévka)",
+     "price": "35 Kč",
+     "allergens": [
+      "1",
+      "7"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Dal Tadka (národní jídlo ze žluté čočky)",
+     "price": "159 Kč",
+     "allergens": [
+      "7"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "Dal Makhani (Tradiční jídlo z černé čočky)",
+     "price": "159 Kč",
+     "allergens": [
+      "7",
+      "8"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "Menu Mix Thali (mix 3 jídel z dnešního menu na děleném talíři)",
+     "price": "179 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Menu Grand Mix Thali (mix všech zdnešního menu na děleném talíři) 200g",
+     "price": "199 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Veg8Café",
+   "url": "https://www.menicka.cz/4108-veg8cafe.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Zpátky jsem 4. 1. 2027",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Restaurace Campo (A-Sport Hotel)",
+   "url": "https://www.menicka.cz/2680-restaurace-campo-a-sport-hotel.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Týdenní obědové menu opět 4. 1. 2027",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Morgal",
+   "url": "https://www.menicka.cz/5401-morgal.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pivnice U Badinů",
+   "url": "https://www.menicka.cz/3129-pivnice-u-badinu.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "PROVOZOVNA DNES UZAVŘENA těšíme se na vás opět v sobotu 2. 1. 2027",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "Potrefená Husa Zelný trh",
+   "url": "https://www.menicka.cz/3165-potrefena-husa-zelny-trh.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Novoroční zelná polévka s klobásou",
+     "price": null,
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Tatarák tvarůžkový",
+     "price": "289 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Tatarák lososový",
+     "price": "339 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "4",
+      "7",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    },
+    {
+     "name": "Tatarák belgický",
+     "price": "369 Kč",
+     "allergens": [
+      "3",
+      "7"
+     ],
+     "soup": false,
+     "status": "no_gluten"
+    },
+    {
+     "name": "SVÍČKOVÁ NA SMETANĚ s houskovým knedlíkem a brusinkovým terčem",
+     "price": "365 Kč",
+     "allergens": [
+      "1",
+      "3",
+      "7",
+      "9",
+      "10"
+     ],
+     "soup": false,
+     "status": "gluten"
+    }
+   ]
+  },
+  {
+   "name": "Gusto Plzeňka",
+   "url": "https://www.menicka.cz/5390-gusto-plzenka.html",
+   "address": null,
+   "dishes": [
+    {
+     "name": "Čočková polévka s opečeným párkem a majoránkou",
+     "price": "85 Kč",
+     "allergens": null,
+     "soup": true,
+     "status": "unknown"
+    },
+    {
+     "name": "Vepřová pečínka kysané zelí, bramborový knedlík",
+     "price": "290 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Špikovaná telecí kýta na paprice krupicové noky s máslem",
+     "price": "350 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Smažený celer a cuketa pikantní dip, máslové brambory s čerstvou pažitkou",
+     "price": "280 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    },
+    {
+     "name": "Citronové tiramisu",
+     "price": "110 Kč",
+     "allergens": null,
+     "soup": false,
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "name": "U Baumannů",
+   "url": "https://www.menicka.cz/5415-u-baumannu.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Hostinec Slunečnice",
+   "url": "https://www.menicka.cz/2654-hostinec-slunecnice.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Dukát",
+   "url": "https://www.menicka.cz/6712-dukat.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Švejk restaurant",
+   "url": "https://www.menicka.cz/5433-svejk-restaurant.html",
    "address": null,
    "dishes": []
   },
@@ -2460,1051 +1962,20 @@
    ]
   },
   {
-   "name": "Indická restaurace Goa",
-   "url": "https://www.menicka.cz/5363-indicka-restaurace-goa.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Tomato soup (rajčatová polévka)",
-     "price": "35 Kč",
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Chicken Jalfrezi (kuřecí kousky s cibulí a paprikou v omáčce)",
-     "price": "159 Kč",
-     "allergens": [
-      "7",
-      "8"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Chicken Korma (kuřecí kousky v jemné omáčce)",
-     "price": "169 Kč",
-     "allergens": [
-      "7",
-      "8"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Corn Mushroom (kukuřice s houbami v omáčce)",
-     "price": "159 Kč",
-     "allergens": [
-      "7",
-      "8"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Veg Passanda (zelenina s omáčkou z červeného vína)",
-     "price": "159 Kč",
-     "allergens": [
-      "7",
-      "8"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Menu Mix Thali (mix 3 jídel z dnešního menu na děleném talíři)",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Menu Grand Mix Thali (mix všech zdnešního menu na děleném talíři) 200g",
-     "price": "199 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Charlie Square",
-   "url": "https://www.menicka.cz/3178-charlie-square.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "0, 22l Drůbeží vývar s masem a nudlemi",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "MENU 1 300g SRBSKÉ KUŘECÍ RIZOTO, sýr, kyselý okurek",
-     "price": "185 Kč",
-     "allergens": [
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "MENU 2 180g VEPŘOVÉ VÝPEČKY, sudové zelí, bramborový knedlík",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "MENU 3 180g ČEVABČIČI, pečené brambory, cibule, hořčice",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Menu 4 300g kuřecí flamendr v bramboráku, sypaný sýrem",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "MENU 5 180g SMAŽENÝ KVĚTÁK, vařené brambory, tatarská omáčka",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Menu 6 300g lívance s lesním ovocem a zakysanou smetanou",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Menu 7 300g tagliatelle s kuřecím masem a listovým špenátem, sýr grana",
-     "price": "195 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "MENU 8 150g VEPŘOVÁ KRKOVIČKA NA MEDU A ČERNÉM PIVĚ, šťouchané brambory",
-     "price": "195 Kč",
-     "allergens": [
-      "7",
-      "9",
-      "12"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "MENU 9 150g PEČENÁ ALJAŠSKÁ TRESKA NA BYLINKÁCH, zeleninový salátek, bramborová kaše",
-     "price": "195 Kč",
-     "allergens": [
-      "4",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "MENU 10 150g ŠPANĚLSKÝ PTÁČEK, jasmínová rýže",
-     "price": "215 Kč",
-     "allergens": [
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    }
-   ]
-  },
-  {
-   "name": "Portoriko",
-   "url": "https://www.menicka.cz/8467-portoriko.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Vývar s kořenovou zeleninou a nudlemi",
-     "price": null,
-     "allergens": [
-      "1",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Bramborové noky s restovanou panenkou a hřibovou omáčkou, sypané parmezánem",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažené kuřecí prsa se šťouchaným bramborem, tatarská omáčka",
-     "price": "165 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažený sýr gouda, nebo hermelín, smažené hranolky, tatarská omáčka",
-     "price": "150 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Chilli con carne s nachos a zakysanou smetanou, podávané s jasmínovou rýží",
-     "price": "165 Kč",
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Restaurace a pivnice Gambrinus",
-   "url": "https://www.menicka.cz/2778-restaurace-a-pivnice-gambrinus.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Bobrava a.s.",
-   "url": "https://www.menicka.cz/5475-bobrava-a-s.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Tusto Pizzeria Ristorante",
-   "url": "https://www.menicka.cz/2786-tusto-pizzeria-ristorante.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Vaříme z á la carte menu",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Potrefená Husa Vaňkovka",
-   "url": "https://www.menicka.cz/2620-potrefena-husa-vankovka.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "0, 25 l hovězí vývar s kořenovou zeleninou a nudlemi",
-     "price": "39 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "TIP 0, 20 kg VEPŘOVÁ PANENKA NA GRILU italské opékané brambory se sušenými rajčaty, bazalkou, rukolou a parmezánem",
-     "price": "279 Kč",
-     "allergens": [
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    }
-   ]
-  },
-  {
-   "name": "U Hovězího pupku",
-   "url": "https://www.menicka.cz/2759-u-hoveziho-pupku.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "120g Hovězí pupek marinovaný v červeném víně, šťouchaný brambor, vídeňská cibulka A1",
-     "price": "219 Kč",
-     "allergens": [
-      "9",
-      "12"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "120g Anglický roastbeef sous vide, opékaný brambor, tatarská omáčka A3",
-     "price": "229 Kč",
-     "allergens": [
-      "10",
-      "12"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "120g Variace listových salátů s čerstvou zeleninou a kuřecím prsem, bylinkový dip, bageta",
-     "price": "185 Kč",
-     "allergens": [
-      "1",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Za Bránou",
-   "url": "https://www.menicka.cz/2665-za-branou.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka dle denní nabídky",
-     "price": "59 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Dukátové buchtičky s vanilkovým krémem, mletý cukr",
-     "price": "185 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "KUNG - PAO jasmínová rýže",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Smažený camembert vařené brambory, naše tatarka",
-     "price": "195 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Krůtí medailonky v sýrovém těstíčku, bramborová kaše",
-     "price": "199 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Vladimír doporučuje HOT TIP týdne: Steak z krkovičky farmářské hranolky, demi blaze",
-     "price": "199 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Restaurace Jakoby",
-   "url": "https://www.menicka.cz/2717-restaurace-jakoby.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Jídelna Máj",
-   "url": "https://www.menicka.cz/2691-jidelna-maj.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hovězí vývar s těstovinou",
-     "price": null,
-     "allergens": [
-      "1",
-      "9"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "Pečené kuře na česneku, vařený brambor",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Špagety s rajčaty a sýrem",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Uzené maso, čočoka na kyselo, chléb",
-     "price": null,
-     "allergens": [
-      "1"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Smažený vepřový řízek, bramborový salát",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Hovězí svíčková na smetaně, kynutý knedlík",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Slepičí s těstovinou (1, 3, 7, 9), Přírodní vepřový řízek, dušená rýže",
-     "price": null,
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Fazolová (9), Vepřová kýta na žampionech, dušená rýže",
-     "price": null,
-     "allergens": [
-      "9"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "Pomlet maso",
-     "price": null,
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Česneková pomazánka, pečivo, ovoce",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Charlies Park",
-   "url": "https://www.menicka.cz/2684-charlies-park.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Kulajda",
-     "price": "75 Kč",
-     "allergens": [
-      "1"
-     ],
-     "soup": true,
-     "status": "gluten"
-    },
-    {
-     "name": "150 g Čočka na kyselo, klobása, vejce, chléb",
-     "price": "175 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "6",
-      "11"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "150 g Kuřecí čínská směs, jasmínová rýže",
-     "price": "195 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "6",
-      "11"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "150 g Holandský řízek, šťouchaný brambor",
-     "price": "195 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "250 g Poctivá lokše s trhanou husou, červeným zelím a cibulkou",
-     "price": "245 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Hostinec Slunečnice",
-   "url": "https://www.menicka.cz/2654-hostinec-slunecnice.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Veg8Café",
-   "url": "https://www.menicka.cz/4108-veg8cafe.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Zpátky jsem 4. 1. 2027",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Stopkova Plzeňská Pivnice",
-   "url": "https://www.menicka.cz/3224-stopkova-plzenska-pivnice.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hovězí vývar s nudlemi |1,3,7,9|",
-     "price": "50 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Kuřecí masová roláda, šťouchané brambory |1,3,7|",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Pečená sekaná, bramborová kaše, rajčatový salát 150 g |1,3,9|",
-     "price": "189 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Restaurace Campo (A-Sport Hotel)",
-   "url": "https://www.menicka.cz/2680-restaurace-campo-a-sport-hotel.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Týdenní obědové menu opět 4. 1. 2027",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Fat free",
-   "url": "https://www.menicka.cz/4916-fat-free.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "- menu pro tento den není sestaveno -",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Bistro - Ocean48",
-   "url": "https://www.menicka.cz/4186-bistro-ocean48.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Otevřeno",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Cook point",
-   "url": "https://www.menicka.cz/4931-cook-point.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Morgal",
-   "url": "https://www.menicka.cz/5401-morgal.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Úvozna",
-   "url": "https://www.menicka.cz/4900-uvozna.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Gusto Plzeňka",
-   "url": "https://www.menicka.cz/5390-gusto-plzenka.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Otevřeno",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Obědy Adam",
-   "url": "https://www.menicka.cz/7533-obedy-adam.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pooll Grill",
-   "url": "https://www.menicka.cz/6863-pooll-grill.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Polévka dle denní nabídky",
-     "price": "35 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Pivnice U Badinů",
-   "url": "https://www.menicka.cz/3129-pivnice-u-badinu.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Hovězí vývar s kořenovou zeleninou a nudlemi",
-     "price": null,
-     "allergens": [
-      "3",
-      "7",
-      "9"
-     ],
-     "soup": true,
-     "status": "no_gluten"
-    },
-    {
-     "name": "150g Smažený kuřecí \"Cordon bleu\" (plněno sýrem eidam + vepřovou šunkou), vařené brambory, tatarská omáčka",
-     "price": "175 Kč",
-     "allergens": [
-      "7",
-      "3",
-      "6",
-      "10"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "420g Špagety s grilovanou zeleninou, strouhaný parmazán",
-     "price": "169 Kč",
-     "allergens": [
-      "7",
-      "3"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "300g Kynuté jahodové knedlíky s tvarohovým nokem, rozpuštěné máslo, moučkový cukr",
-     "price": "179 Kč",
-     "allergens": [
-      "1",
-      "7",
-      "3"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "130g Filet norského lososa na grilu marinovaný v Teriyaky omáčce, trhané salátové listy, pomerančová zálivka, rukola, Cheddarové toasty",
-     "price": "195 Kč",
-     "allergens": [
-      "1",
-      "7",
-      "3",
-      "4",
-      "6"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "180g Mletý přírodní biftek (60% hovězí + 40% vepřové) plněný Balkánským sýrem, pečené brambory grenaille, tzatziki",
-     "price": "189 Kč",
-     "allergens": [
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    }
-   ]
-  },
-  {
-   "name": "Restaurant Padowetz",
-   "url": "https://www.menicka.cz/2743-restaurant-padowetz.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Žampionový krém",
-     "price": null,
-     "allergens": [
-      "1",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Kuřecí paličky BBQ, americké brambory s česnekem, salát Coleslaw",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "7",
-      "9"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Chilli con Carne, čerstvý chléb",
-     "price": "159 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": ". Variace listových salátu, kuřecí smaženky, bylinkový dip rozpečená bageta nebo tmavý celozrnný chléb",
-     "price": "169 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Plzeňský Dvůr",
-   "url": "https://www.menicka.cz/2724-plzensky-dvur.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Česneková polévka s opečenými krutóny",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Medailonky z panenské svíčkové se švestkovou omáčkou, šťouchané brambory",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Čočka nakyselo s párkem, sterilovaná okurka, chléb",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Smažený kuřecí řízek, bramborová kaše",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Potrefená Husa Zelný trh",
-   "url": "https://www.menicka.cz/3165-potrefena-husa-zelny-trh.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Tatarák tvarůžkový",
-     "price": "289 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Tatarák lososový",
-     "price": "339 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "4",
-      "7",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    },
-    {
-     "name": "Tatarák belgický",
-     "price": "369 Kč",
-     "allergens": [
-      "3",
-      "7"
-     ],
-     "soup": false,
-     "status": "no_gluten"
-    },
-    {
-     "name": "SVÍČKOVÁ NA SMETANĚ s houskovým knedlíkem a brusinkovým terčem",
-     "price": "365 Kč",
-     "allergens": [
-      "1",
-      "3",
-      "7",
-      "9",
-      "10"
-     ],
-     "soup": false,
-     "status": "gluten"
-    }
-   ]
-  },
-  {
-   "name": "Raj Hlinky",
-   "url": "https://www.menicka.cz/6751-raj-hlinky.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Dukát",
-   "url": "https://www.menicka.cz/6712-dukat.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pizzeria & Ristorante IL CAPO",
-   "url": "https://www.menicka.cz/3149-pizzeria-ristorante-il-capo.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Charlie Street",
-   "url": "https://www.menicka.cz/2615-charlie-street.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "Kulajda s čerstvým koprem",
-     "price": "34 Kč",
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Smažená sýrová jehla se šunkou s vařenými brambory a tatarskou omáčkou",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "300g Variace salátů s kuřecím masem, kukuřicí, cherry rajčaty, okurkou, šalotkovým dresinkem a rozpečeným toustem",
-     "price": "169 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "150g Debrecínský hovězí guláš s červenou cibulí a houskovým knedlíkem",
-     "price": "179 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
    "name": "Campus River",
    "url": "https://www.menicka.cz/3232-campus-river.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Za Kapličkou",
-   "url": "https://www.menicka.cz/3279-za-kaplickou.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "masový vývar",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    },
-    {
-     "name": "Čočka se sázeným vejcem, okurek, chléb",
-     "price": "149 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Smažený krůtí řízek, šťouchané brambory",
-     "price": "159 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    },
-    {
-     "name": "Vepřová žebírka, obloha, chléb",
-     "price": "185 Kč",
-     "allergens": null,
-     "soup": false,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
-   "name": "Na Kovárně",
-   "url": "https://www.menicka.cz/2646-na-kovarne.html",
-   "address": null,
-   "dishes": [
-    {
-     "name": "VIZ SEKCE „VÍKENDOVÁ NABÍDKA“",
-     "price": null,
-     "allergens": null,
-     "soup": true,
-     "status": "unknown"
-    }
-   ]
-  },
-  {
    "name": "IQ Restaurant Morávka",
    "url": "https://www.menicka.cz/6380-iq-restaurant-moravka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Raj Hlinky",
+   "url": "https://www.menicka.cz/6751-raj-hlinky.html",
    "address": null,
    "dishes": []
   },
@@ -3515,86 +1986,8 @@
    "dishes": []
   },
   {
-   "name": "Nok Nok",
-   "url": "https://www.menicka.cz/4971-nok-nok.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Korzár",
-   "url": "https://www.menicka.cz/2663-restaurace-korzar.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Tripoli restaurant",
-   "url": "https://www.menicka.cz/3206-tripoli-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Zágreb",
-   "url": "https://www.menicka.cz/2611-zagreb.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Sushi Noodles",
-   "url": "https://www.menicka.cz/10055-sushi-noodles.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pivnice Na Rohu Divadelní",
-   "url": "https://www.menicka.cz/3247-pivnice-na-rohu-divadelni.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Hnízdo",
-   "url": "https://www.menicka.cz/3843-restaurace-hnizdo.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "SMASH Burgers – Mojmírovo náměstí",
-   "url": "https://www.menicka.cz/10305-smash-burgers-mojmirovo-namesti.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Garden Restaurant & Pub",
-   "url": "https://www.menicka.cz/6991-garden-restaurant-pub.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Švejk restaurant",
-   "url": "https://www.menicka.cz/5433-svejk-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pivovarská restaurace Moravia",
-   "url": "https://www.menicka.cz/6898-pivovarska-restaurace-moravia.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Jídelna IBC Příkop",
-   "url": "https://www.menicka.cz/3868-jidelna-ibc-prikop.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pizzeria U Kalvodů",
-   "url": "https://www.menicka.cz/2693-pizzeria-u-kalvodu.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Sharingham",
-   "url": "https://www.menicka.cz/5396-restaurace-sharingham.html",
+   "name": "KANCL bistro",
+   "url": "https://www.menicka.cz/8518-kancl-bistro.html",
    "address": null,
    "dishes": []
   },
@@ -3605,8 +1998,26 @@
    "dishes": []
   },
   {
-   "name": "Restaurace Union",
-   "url": "https://www.menicka.cz/6968-restaurace-union.html",
+   "name": "Restaurace Korzár",
+   "url": "https://www.menicka.cz/2663-restaurace-korzar.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Potrefená Husa Vaňkovka",
+   "url": "https://www.menicka.cz/2620-potrefena-husa-vankovka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Za Bránou",
+   "url": "https://www.menicka.cz/2665-za-branou.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Garden Restaurant & Pub",
+   "url": "https://www.menicka.cz/6991-garden-restaurant-pub.html",
    "address": null,
    "dishes": []
   },
@@ -3617,38 +2028,26 @@
    "dishes": []
   },
   {
-   "name": "Pivovarská Starobrno",
-   "url": "https://www.menicka.cz/5374-pivovarska-starobrno.html",
+   "name": "Pivovarská restaurace Moravia",
+   "url": "https://www.menicka.cz/6898-pivovarska-restaurace-moravia.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "U Baumannů",
-   "url": "https://www.menicka.cz/5415-u-baumannu.html",
+   "name": "Stopkova Plzeňská Pivnice",
+   "url": "https://www.menicka.cz/3224-stopkova-plzenska-pivnice.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Na Trati",
-   "url": "https://www.menicka.cz/2643-na-trati.html",
+   "name": "Portoriko",
+   "url": "https://www.menicka.cz/8467-portoriko.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Bistro PLAC",
-   "url": "https://www.menicka.cz/5429-bistro-plac.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Pastouška",
-   "url": "https://www.menicka.cz/3201-restaurace-pastouska.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurant Mitrovski",
-   "url": "https://www.menicka.cz/3137-restaurant-mitrovski.html",
+   "name": "Charlies Park",
+   "url": "https://www.menicka.cz/2684-charlies-park.html",
    "address": null,
    "dishes": []
   },
@@ -3659,8 +2058,32 @@
    "dishes": []
   },
   {
-   "name": "KANCL bistro",
-   "url": "https://www.menicka.cz/8518-kancl-bistro.html",
+   "name": "Jídelna IBC Příkop",
+   "url": "https://www.menicka.cz/3868-jidelna-ibc-prikop.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Za Kapličkou",
+   "url": "https://www.menicka.cz/3279-za-kaplickou.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Na Trati",
+   "url": "https://www.menicka.cz/2643-na-trati.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Tripoli restaurant",
+   "url": "https://www.menicka.cz/3206-tripoli-restaurant.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "SMASH Burgers – Mojmírovo náměstí",
+   "url": "https://www.menicka.cz/10305-smash-burgers-mojmirovo-namesti.html",
    "address": null,
    "dishes": []
   },
@@ -3671,8 +2094,62 @@
    "dishes": []
   },
   {
-   "name": "Grasel Haus",
-   "url": "https://www.menicka.cz/10284-grasel-haus.html",
+   "name": "Charlie Square",
+   "url": "https://www.menicka.cz/3178-charlie-square.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pizzeria U Kalvodů",
+   "url": "https://www.menicka.cz/2693-pizzeria-u-kalvodu.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Jakoby",
+   "url": "https://www.menicka.cz/2717-restaurace-jakoby.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Nok Nok",
+   "url": "https://www.menicka.cz/4971-nok-nok.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Zágreb",
+   "url": "https://www.menicka.cz/2611-zagreb.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurant Mitrovski",
+   "url": "https://www.menicka.cz/3137-restaurant-mitrovski.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pivnice Na Rohu Divadelní",
+   "url": "https://www.menicka.cz/3247-pivnice-na-rohu-divadelni.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Sharingham",
+   "url": "https://www.menicka.cz/5396-restaurace-sharingham.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Pastouška",
+   "url": "https://www.menicka.cz/3201-restaurace-pastouska.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pivovarská Starobrno",
+   "url": "https://www.menicka.cz/5374-pivovarska-starobrno.html",
    "address": null,
    "dishes": []
   },
@@ -3683,140 +2160,44 @@
    "dishes": []
   },
   {
-   "name": "Sono Grill&Bar",
-   "url": "https://www.menicka.cz/9517-sono-grill-bar.html",
+   "name": "Plzeňský Dvůr",
+   "url": "https://www.menicka.cz/2724-plzensky-dvur.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Slatina Bistro",
-   "url": "https://www.menicka.cz/6720-slatina-bistro.html",
+   "name": "Sushi Noodles",
+   "url": "https://www.menicka.cz/10055-sushi-noodles.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Oh! Pho",
-   "url": "https://www.menicka.cz/5342-oh-pho.html",
+   "name": "Restaurace Hnízdo",
+   "url": "https://www.menicka.cz/3843-restaurace-hnizdo.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Casa del gusto",
-   "url": "https://www.menicka.cz/8655-casa-del-gusto.html",
+   "name": "Restaurant Padowetz",
+   "url": "https://www.menicka.cz/2743-restaurant-padowetz.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "U Dvou kosů",
-   "url": "https://www.menicka.cz/9375-u-dvou-kosu.html",
+   "name": "Charlie Street",
+   "url": "https://www.menicka.cz/2615-charlie-street.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Bistro Šindelář",
-   "url": "https://www.menicka.cz/3240-bistro-sindelar.html",
+   "name": "Restaurace Union",
+   "url": "https://www.menicka.cz/6968-restaurace-union.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Kometa Arena Pub",
-   "url": "https://www.menicka.cz/2687-kometa-arena-pub.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Třech čertů - Dvořáková",
-   "url": "https://www.menicka.cz/8401-u-trech-certu-dvorakova.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pivní Opice",
-   "url": "https://www.menicka.cz/3170-pivni-opice.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Železná Růže",
-   "url": "https://www.menicka.cz/9409-zelezna-ruze.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Pohoštění u Šroubka",
-   "url": "https://www.menicka.cz/2696-pohosteni-u-sroubka.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Obědy od Zacha",
-   "url": "https://www.menicka.cz/4864-obedy-od-zacha.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Rebio Orlí",
-   "url": "https://www.menicka.cz/2745-rebio-orli.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Fairko",
-   "url": "https://www.menicka.cz/3930-restaurace-fairko.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Alvin",
-   "url": "https://www.menicka.cz/2774-alvin.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Jean Pauls",
-   "url": "https://www.menicka.cz/3884-jean-pauls.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Gourmet Restaurant",
-   "url": "https://www.menicka.cz/2649-gourmet-restaurant.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Okruh Pub",
-   "url": "https://www.menicka.cz/3162-restaurace-okruh-pub.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Suzies",
-   "url": "https://www.menicka.cz/3830-suzies.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "BUDDHA",
-   "url": "https://www.menicka.cz/9564-buddha.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Bistro 22",
-   "url": "https://www.menicka.cz/6042-bistro-22.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Dělnický dům Židenice",
-   "url": "https://www.menicka.cz/2626-delnicky-dum-zidenice.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "BUDDHA 2",
-   "url": "https://www.menicka.cz/9582-buddha-2.html",
+   "name": "Bistro PLAC",
+   "url": "https://www.menicka.cz/5429-bistro-plac.html",
    "address": null,
    "dishes": []
   },
@@ -3827,50 +2208,38 @@
    "dishes": []
   },
   {
-   "name": "Jazzmin Bar & Dining",
-   "url": "https://www.menicka.cz/9983-jazzmin-bar-dining.html",
+   "name": "Pivní Opice",
+   "url": "https://www.menicka.cz/3170-pivni-opice.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Mulgogi",
-   "url": "https://www.menicka.cz/8847-mulgogi.html",
+   "name": "Bistro - Ocean48",
+   "url": "https://www.menicka.cz/4186-bistro-ocean48.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "U Kajmana",
-   "url": "https://www.menicka.cz/5413-u-kajmana.html",
+   "name": "Bobrava a.s.",
+   "url": "https://www.menicka.cz/5475-bobrava-a-s.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Kart Klub",
-   "url": "https://www.menicka.cz/3855-kart-klub.html",
+   "name": "Bistro Šindelář",
+   "url": "https://www.menicka.cz/3240-bistro-sindelar.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Pivnice Na Sýpce",
-   "url": "https://www.menicka.cz/5452-pivnice-na-sypce.html",
+   "name": "U Dvou kosů",
+   "url": "https://www.menicka.cz/9375-u-dvou-kosu.html",
    "address": null,
    "dishes": []
   },
   {
-   "name": "Bistro Ministerio",
-   "url": "https://www.menicka.cz/6694-bistro-ministerio.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "Restaurace Na-tahu",
-   "url": "https://www.menicka.cz/3160-restaurace-na-tahu.html",
-   "address": null,
-   "dishes": []
-  },
-  {
-   "name": "U Kormidla",
-   "url": "https://www.menicka.cz/6690-u-kormidla.html",
+   "name": "Jean Pauls",
+   "url": "https://www.menicka.cz/3884-jean-pauls.html",
    "address": null,
    "dishes": []
   },
@@ -3881,14 +2250,188 @@
    "dishes": []
   },
   {
-   "name": "Maybe coffee & bistro",
-   "url": "https://www.menicka.cz/8289-maybe-coffee-bistro.html",
+   "name": "Mulgogi",
+   "url": "https://www.menicka.cz/8847-mulgogi.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Kometa Arena Pub",
+   "url": "https://www.menicka.cz/2687-kometa-arena-pub.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Casa del gusto",
+   "url": "https://www.menicka.cz/8655-casa-del-gusto.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pohoštění u Šroubka",
+   "url": "https://www.menicka.cz/2696-pohosteni-u-sroubka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Slatina Bistro",
+   "url": "https://www.menicka.cz/6720-slatina-bistro.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Sono Grill&Bar",
+   "url": "https://www.menicka.cz/9517-sono-grill-bar.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Jídelna Máj",
+   "url": "https://www.menicka.cz/2691-jidelna-maj.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Bistro 22",
+   "url": "https://www.menicka.cz/6042-bistro-22.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Gourmet Restaurant",
+   "url": "https://www.menicka.cz/2649-gourmet-restaurant.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Železná Růže",
+   "url": "https://www.menicka.cz/9409-zelezna-ruze.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Kajmana",
+   "url": "https://www.menicka.cz/5413-u-kajmana.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Bistro Ministerio",
+   "url": "https://www.menicka.cz/6694-bistro-ministerio.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Kart Klub",
+   "url": "https://www.menicka.cz/3855-kart-klub.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Oh! Pho",
+   "url": "https://www.menicka.cz/5342-oh-pho.html",
    "address": null,
    "dishes": []
   },
   {
    "name": "První Doubravnická",
    "url": "https://www.menicka.cz/4948-prvni-doubravnicka.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pooll Grill",
+   "url": "https://www.menicka.cz/6863-pooll-grill.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Alvin",
+   "url": "https://www.menicka.cz/2774-alvin.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Fairko",
+   "url": "https://www.menicka.cz/3930-restaurace-fairko.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Maybe coffee & bistro",
+   "url": "https://www.menicka.cz/8289-maybe-coffee-bistro.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Obědy od Zacha",
+   "url": "https://www.menicka.cz/4864-obedy-od-zacha.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Kormidla",
+   "url": "https://www.menicka.cz/6690-u-kormidla.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Okruh Pub",
+   "url": "https://www.menicka.cz/3162-restaurace-okruh-pub.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Jazzmin Bar & Dining",
+   "url": "https://www.menicka.cz/9983-jazzmin-bar-dining.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "BUDDHA",
+   "url": "https://www.menicka.cz/9564-buddha.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Restaurace Na-tahu",
+   "url": "https://www.menicka.cz/3160-restaurace-na-tahu.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "U Třech čertů - Dvořáková",
+   "url": "https://www.menicka.cz/8401-u-trech-certu-dvorakova.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Pivnice Na Sýpce",
+   "url": "https://www.menicka.cz/5452-pivnice-na-sypce.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Rebio Orlí",
+   "url": "https://www.menicka.cz/2745-rebio-orli.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Nepal Curry House",
+   "url": "https://www.menicka.cz/9932-nepal-curry-house.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "BUDDHA 2",
+   "url": "https://www.menicka.cz/9582-buddha-2.html",
+   "address": null,
+   "dishes": []
+  },
+  {
+   "name": "Dělnický dům Židenice",
+   "url": "https://www.menicka.cz/2626-delnicky-dum-zidenice.html",
    "address": null,
    "dishes": []
   },
